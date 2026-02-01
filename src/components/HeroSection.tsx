@@ -7,8 +7,8 @@ export default function HeroSection() {
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Left side - Text */}
-          <div className="text-left">
-            <div className="flex flex-col items-center justify-center">
+          <div className="text-left animate-slide-left">
+            <div className="flex flex-col items-center justify-center animate-slide-up">
               <h1 className="text-5xl md:text-6xl font-bold whitespace-nowrap leading-none">
                 We build EHR software
               </h1>
@@ -20,7 +20,7 @@ export default function HeroSection() {
           </div>
 
           {/* Right side - Image */}
-          <div className="relative h-96 lg:h-full min-h-96">
+          <div className="relative h-96 lg:h-full min-h-96 animate-slide-right">
             <Image
               src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&h=600&fit=crop"
               alt="Modern clinic workspace"

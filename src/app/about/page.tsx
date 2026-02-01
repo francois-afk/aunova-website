@@ -3,7 +3,7 @@ import Footer from '@/components/Footer'
 
 export const metadata = {
   title: 'About Aunova',
-  description: 'Learn about our mission to revolutionize EHR software',
+  description: 'Learn about our modular approach to EHR software',
 }
 
 export default function About() {
@@ -16,34 +16,63 @@ export default function About() {
             About Aunova
           </h1>
           
-          <div className="prose prose-lg max-w-none">
-            <p className="text-xl text-gray-600 mb-6">
-              Aunova is dedicated to building bespoke Electronic Health Record (EHR) software that 
-              meets the unique needs of healthcare providers.
-            </p>
+          <div className="space-y-8 text-gray-700">
+            <div>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">The Problem</h2>
+              <p className="text-lg mb-4">
+                The healthcare industry is flooded with EHR software solutions. Many are free or low-cost, but they share a common problem: they&apos;re complicated, confusing, and overwhelming for users.
+              </p>
+              <p className="text-lg">
+                Clinicians and staff struggle to navigate overly complex interfaces. Features pile up unnecessarily, slowing down workflows instead of improving them. Users spend more time fighting the software than actually seeing patients.
+              </p>
+            </div>
 
-            <h2 className="text-3xl font-bold text-gray-900 mt-12 mb-4">Our Mission</h2>
-            <p className="text-gray-600 mb-6">
-              We believe that one-size-fits-all EHR solutions don&apos;t work for modern healthcare. 
-              That&apos;s why we create custom, scalable EHR software tailored to your specific workflows 
-              and requirements.
-            </p>
+            <div>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">Our Solution: Modular Design</h2>
+              <p className="text-lg mb-4">
+                We built Aunova with a fundamentally different approach: <strong>modularity</strong>. Your EHR should be tailored to your practice, not the other way around.
+              </p>
+              <p className="text-lg mb-6">
+                With Aunova, you choose exactly the features your practice needs:
+              </p>
+              <ul className="text-lg space-y-3 list-disc list-inside mb-4">
+                <li><strong>Patient Data Management</strong> - Core patient records and history</li>
+                <li><strong>Appointment Scheduling</strong> - Streamlined booking and clinic management</li>
+                <li><strong>AI Integration</strong> - Intelligent assistance with diagnostics and workflows</li>
+                <li><strong>Data Analytics</strong> - Track patient trends and practice performance</li>
+                <li>And more, as your practice evolves</li>
+              </ul>
+              <p className="text-lg">
+                Start simple. Scale gradually. Pay only for what you use.
+              </p>
+            </div>
 
-            <h2 className="text-3xl font-bold text-gray-900 mt-12 mb-4">What We Do</h2>
-            <ul className="text-gray-600 mb-6 list-disc list-inside space-y-3">
-              <li>Design and develop custom EHR systems from the ground up</li>
-              <li>Integrate with existing healthcare systems and workflows</li>
-              <li>Provide ongoing support and maintenance</li>
-              <li>Ensure full compliance with healthcare regulations (HIPAA, etc.)</li>
-              <li>Optimize for user experience and clinical efficiency</li>
-            </ul>
+            <div>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">Built for Any Size</h2>
+              <p className="text-lg mb-4">
+                Whether you&apos;re a solo GP practice or a large medical center with 20+ doctors and even more nurses, Aunova adapts to your needs.
+              </p>
+              <p className="text-lg">
+                Small practice? Keep it lean with just patient records and scheduling. Growing organization? Add analytics, AI integration, and advanced features as you expand. The system grows with you without unnecessary complexity.
+              </p>
+            </div>
 
-            <h2 className="text-3xl font-bold text-gray-900 mt-12 mb-4">Why Choose Aunova?</h2>
-            <p className="text-gray-600">
-              We understand healthcare. Our team brings deep expertise in medical workflows, 
-              regulatory compliance, and technology. We partner with you to create EHR solutions 
-              that improve patient care and operational efficiency.
-            </p>
+            <div>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">Why Aunova?</h2>
+              <ul className="text-lg space-y-3 list-disc list-inside">
+                <li><strong>Simplicity First</strong> - Intuitive interfaces that clinicians actually want to use</li>
+                <li><strong>Modular Pricing</strong> - You only pay for the features you need</li>
+                <li><strong>Scalability</strong> - Grows seamlessly as your practice grows</li>
+                <li><strong>Healthcare Focused</strong> - Built by people who understand clinical workflows</li>
+                <li><strong>Easy to Use</strong> - No steep learning curve, minimal training required</li>
+              </ul>
+            </div>
+
+            <div className="bg-emerald-50 p-8 rounded-lg border border-emerald-200 mt-12">
+              <p className="text-lg text-gray-700">
+                We believe that great EHR software shouldn&apos;t be complicated. It should get out of the way and let clinicians focus on what matters: patient care.
+              </p>
+            </div>
           </div>
         </section>
       </main>
